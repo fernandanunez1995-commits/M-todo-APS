@@ -1,0 +1,10 @@
+Distancia;Trafico;Clima;Ruta
+larga;alto;lluvia;A-C-D
+media;medio;nublado;A-B-D
+corta;medio;soleado;A-B
+larga;alto;lluvia;A-C-D
+media;bajo;nublado;A-B-D
+corta;bajo;soleado;A-B
+media;medio;lluvia;A-C-D
+larga;alto;nublado;A-B-C
+corta;bajo;soleado;A-D
